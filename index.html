@@ -1,1 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shaxrux & Ruxshona - Fotiha Celebration</title>
+  <link rel="stylesheet" href="wedding.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <div class="pattern-background"></div>
+    <main class="sections-wrapper">
+      <section class="page page-hero visible" data-section="hero">
+        <div class="panel">
+          <p class="eyebrow">Together with our loved friends and family</p>
+          <h1 class="hero-title">Shaxrux <span class="ampersand">&</span> Ruxshona</h1>
+          <p class="hero-subtitle">Celebrating our Fotiha Party</p>
+          <div class="hero-flourish">🌸</div>
+          <div class="scroll-hint">
+            <span class="scroll-icon"></span>
+            Scroll down to discover the celebration details
+          </div>
+        </div>
+      </section>
+
+      <section class="page page-details" data-section="details">
+        <div class="panel">
+          <span class="panel-label">Venue & Time</span>
+          <h2>Almaz Restaurant</h2>
+          <p class="description">
+            <a class="address-link" href="https://www.google.com/maps/place/Almaz+Restaurant+Banquet+Hall/@40.5960658,-73.9837678,43m/data=!3m1!1e3!4m15!1m8!3m7!1s0x89c245aaba6e2c39:0x3b73deab0e8bd3af!2s2637+86th+St,+Brooklyn,+NY+11223!3b1!8m2!3d40.5960793!4d-73.9837605!16s%2Fg%2F11bw3yf9n0!3m5!1s0x89c245ea5efb059d:0x197347947c9cd193!8m2!3d40.5960793!4d-73.9837605!16s%2Fg%2F11shwxb7lh?entry=ttu&g_ep=EgoyMDI2MDUxMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noreferrer">
+              2637 86th St, Brooklyn, NY 11223
+            </a>
+          </p>
+          <div class="info-grid">
+            <div class="info-item slide-left">
+              <span class="info-icon">&#x1F4C5;</span>
+              <div class="info-copy">
+                <small>Date</small>
+                <strong>June 5th, 2026</strong>
+              </div>
+            </div>
+            <div class="info-item slide-right">
+              <span class="info-icon">&#x1F556;</span>
+              <div class="info-copy">
+                <small>Time</small>
+                <strong>6:00 PM</strong>
+              </div>
+            </div>
+          </div>
+          <p class="description note">A refined Uzbek-inspired evening filled with family, tradition, and celebration.</p>
+        </div>
+      </section>
+
+      <section class="page page-celebrate" data-section="celebrate">
+        <div class="panel">
+          <span class="ribbon">FOTIHA</span>
+          <h2>Join us for a joyful celebration</h2>
+          <p class="description">Dress elegantly, bring your warm wishes, and share this special evening with us.</p>
+          <a class="cta-button" href="Shaxrux_Ruxshona_Fotiha.ics" download="Shaxrux_Ruxshona_Fotiha.ics">Save the Date</a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const sections = document.querySelectorAll('[data-section]');
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+          }
+        });
+      },
+      { threshold: 0.35 }
+    );
+
+    sections.forEach((section) => observer.observe(section));
+  </script>
+</body>
+</html>
 
